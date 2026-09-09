@@ -266,6 +266,22 @@ img {
     margin-inline: auto;
 }
 
+.privacy-policy {
+    max-width: 52rem;
+    padding-top: calc(var(--nav-height) + 3rem);
+    padding-bottom: 3rem;
+    overflow-wrap: break-word;
+}
+
+.privacy-policy h1 {
+    font-size: clamp(2.4rem, 6vw, 3.5rem);
+    letter-spacing: -0.04em;
+}
+
+.privacy-policy section {
+    margin-top: 2.5rem;
+}
+
 .services-section {
     background: var(--color-surface);
 }
